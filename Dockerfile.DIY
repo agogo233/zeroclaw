@@ -84,6 +84,8 @@ COPY crates/zeroclaw-plugins/tests/fixtures/tool-socket-fixture/src crates/zeroc
 COPY crates/zeroclaw-plugins/tests/fixtures/tool-websocket-fixture/src crates/zeroclaw-plugins/tests/fixtures/tool-websocket-fixture/src
 # Added by upstream #11303 (channel websocket lifecycle fixture)
 COPY crates/zeroclaw-plugins/tests/fixtures/channel-websocket-fixture/src crates/zeroclaw-plugins/tests/fixtures/channel-websocket-fixture/src
+# Added by upstream #12440 (host-mediated agent wake dispatch fixture)
+COPY crates/zeroclaw-plugins/tests/fixtures/tool-dispatch-fixture/src crates/zeroclaw-plugins/tests/fixtures/tool-dispatch-fixture/src
 COPY crates/zeroclaw-tls/src crates/zeroclaw-tls/src
 COPY crates/zeroclaw-relay-proto/src crates/zeroclaw-relay-proto/src
 COPY crates/zeroclaw-rpc-proto/src crates/zeroclaw-rpc-proto/src
