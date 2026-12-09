@@ -60,7 +60,9 @@ COPY crates/zeroclaw-providers/src crates/zeroclaw-providers/src
 COPY crates/zeroclaw-infra/src crates/zeroclaw-infra/src
 COPY crates/zeroclaw-spawn/src crates/zeroclaw-spawn/src
 COPY crates/zeroclaw-runtime/src crates/zeroclaw-runtime/src
-COPY crates/zeroclaw-runtime/locales crates/zeroclaw-runtime/locales
+COPY crates/zeroclaw-i18n/src crates/zeroclaw-i18n/src
+COPY crates/zeroclaw-i18n/locales crates/zeroclaw-i18n/locales
+COPY crates/zeroclaw-observability/src crates/zeroclaw-observability/src
 COPY crates/zeroclaw-tools/locales crates/zeroclaw-tools/locales
 COPY crates/zeroclaw-gateway/src crates/zeroclaw-gateway/src
 COPY crates/zeroclaw-dist/src crates/zeroclaw-dist/src
